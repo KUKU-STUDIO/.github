@@ -16,7 +16,7 @@
 
 ## Checklist
 
-- [ ] Rama `feature/<tema>` o `fix/<tema>`, PR a `main`
+- [ ] Rama `feature/<tema>` o `fix/<tema>`, PR a `dev`
 - [ ] Commits en Conventional Commits, en inglés, con sus tests y su documentación
 - [ ] Sin `.env`, llaves, tokens ni correos reales (ejemplos ficticios)
 - [ ] Documentación actualizada si cambia el comportamiento
